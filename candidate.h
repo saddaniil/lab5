@@ -1,6 +1,7 @@
 #ifndef CANDIDATE_H
 #define CANDIDATE_H
 
+
 typedef struct {
     int id;
     char full_name[100];
