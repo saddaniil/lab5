@@ -45,7 +45,7 @@ void add_candidate() {
     printf("Введите зарплату: ");
     scanf("%lf", &c.expected_salary);
 
-    printf("Введите статус (В поиске/Нанят): ");
+    printf("Введите статус: ");
     getchar();
     fgets(c.status, 20, stdin);
     c.status[strlen(c.status) - 1] = '\0';
@@ -157,7 +157,6 @@ void save_to_file(const char *filename) {
         printf("Ошибка файла.\n");
         return;
     }
-ока (без пробелов), %lf - double
     for (int i = 0; i < count; i++) {
         fprintf(f, "%d %s %s %lf %s\n", 
                 database[i].id, database[i].full_name, 
