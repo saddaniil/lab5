@@ -196,6 +196,7 @@ void load_from_file(const char *filename) {
     printf("База загружена.\n");
 }
 
+
 void print_menu() {
     printf("\n=== БАЗА КОМПАНИИ ПО НАЙМУ ===\n");
     printf("1. Вывести всех\n");
