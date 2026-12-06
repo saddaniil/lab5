@@ -1,20 +1,19 @@
 #ifndef CANDIDATE_H
 #define CANDIDATE_H
 
-typedef struct {
+struct Candidate {
     int id;
     char full_name[100];
     char desired_position[50];
     double expected_salary;
     char status[20];
-} Candidate;
+    struct Candidate *next;
+};
 
-extern Candidate *database;
-extern int count;
-extern int capacity;
+extern struct Candidate *head;
 
-void init_database();
-void free_database();
+void init_list();
+void free_list();
 void add_candidate();
 void print_all();
 void search_candidates();

@@ -5,7 +5,7 @@ int main() {
     const char *filename = "database.txt";
     int choice;
 
-    init_database();
+    init_list();
     load_from_file(filename);
 
     while (1) {
@@ -23,7 +23,7 @@ int main() {
         else if (choice == 5) edit_candidate();
         else if (choice == 0) {
             save_to_file(filename);
-            free_database();
+            free_list();
             printf("Выход...\n");
             break;
         }
@@ -33,4 +33,3 @@ int main() {
     }
     return 0;
 }
-
